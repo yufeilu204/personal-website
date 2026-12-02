@@ -11,7 +11,7 @@ Favorite emoji: 🌚
 Favorite hobby: Traveling
 
 Favorite animal: Cat 
-![My cat](./cat.jpg)
+![My cat](./cat.jpeg)
 
 ↑ This is my cat!
 
