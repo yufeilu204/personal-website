@@ -2,16 +2,17 @@
 
 Favorite food: *Hot pot* 🍲
 
-Favorite drink: **Matcha latte**
+Favorite drink: **Matcha latte** 🍵
 
-Favorite season: Autumn
+Favorite season: Autumn 🍂
 
 Favorite emoji: 🌚
 
 Favorite hobby: Traveling
 
-Favorite animal: Cat 
-<img src="./cat.jpeg" alt="My cat" width="300">
+Favorite animal: Cat
+
+<img src="./cat.jpg" alt="My cat" width="300">
 
 ↑ This is my cat!
 
