@@ -12,7 +12,7 @@ Favorite hobby: Traveling
 
 Favorite animal: Cat
 
-<img src="./cat.jpg" alt="My cat" width="300">
+<img src="./cat.jpeg" alt="My cat" width="300">
 
 ↑ This is my cat!
 
